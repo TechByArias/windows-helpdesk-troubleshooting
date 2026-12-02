@@ -66,7 +66,14 @@ In the command prompt, type 'ping' 8.8.8.8.
 
 ![External connectivity ping test](8ping.png)
 
-**8.8.8.8 is a public DNS server operated by Google. We're using it's IP address to test connectivity without relying on DNS name resolution** 
+8.8.8.8 is a public DNS server operated by Google. We're using it's IP address to test connectivity without relying on DNS name resolution
+
+### Result
+
+- **Packets received:** 4/4
+- **Packet loss:** 0%
+- **Average response time:** 25 ms
+
 
 
 

@@ -56,5 +56,8 @@ In the Command Prompt, type:
 
 ![Successful default gateway ping test](ping.png)
 
+**Result:** 4 packets received, 0% packet loss. The IP responded successfully. 
+
+This confirms that the computer can communicate with the gateway. It does not confirm that the internet or the clinic application is working. 
 
 

@@ -54,11 +54,7 @@ Look at the ipconfig output from Step 1 and find the IPv4 address listed next to
 In the Command Prompt, type: 
 'ping' YOUR-DEFAULT-GATEWAY-IP 
 
+![Successful default gateway ping test](ping.png)
 
-
-
-First, gather evidence. The `ipconfig` command helps you inspect the computer's network settings. Depending on what you find, you may need additional tests to narrow down the cause.
-
-Remember: one command rarely tells you the whole story. Good IT support means investigating carefully, documenting what you discover, and choosing the next step based on evidence.
 
 

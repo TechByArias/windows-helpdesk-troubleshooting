@@ -46,13 +46,16 @@ The main idea is that the subnet mask helps define the boundaries of the local I
 Your default gateway is usually your router or another network device that forwards traffic toward other networks.
 Think of it like an exit from your neighborhood. When your computer needs to reach a destination outside its local network, it generally sends traffic through the default gateway.
 
-## Step 2: Why Does This Matter in Healthcare IT?
+## Step 2: Test The Default Gateway 
 
-Let's return to our fictional medical clinic.
+### Find your Default Gateway and run the test
+Look at the ipconfig output from Step 1 and find the IPv4 address listed next to Default Gateway.
 
-An employee tells you they can't access an internal application. Should you immediately assume the network is down?
+In the Command Prompt, type: 
+'ping' YOUR-DEFAULT-GATEWAY-IP 
 
-Not yet!
+
+
 
 First, gather evidence. The `ipconfig` command helps you inspect the computer's network settings. Depending on what you find, you may need additional tests to narrow down the cause.
 

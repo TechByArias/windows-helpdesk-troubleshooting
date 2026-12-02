@@ -12,7 +12,7 @@ Imagine you're working in IT support at a medical clinic. An employee contacts y
 
 Instead of guessing, let's investigate the problem and gather evidence. I'll walk you through basic Windows troubleshooting and explain each step along the way.
 
-## Step 1: Let's Use `ipconfig'
+## Step 1: Let's Use `ipconfig`
 
 Before troubleshooting a network problem, let's find out how the computer is configured.
 
@@ -52,7 +52,7 @@ Think of it like an exit from your neighborhood. When your computer needs to rea
 Look at the ipconfig output from Step 1 and find the IPv4 address listed next to Default Gateway.
 
 In the Command Prompt, type: 
-'ping' YOUR-DEFAULT-GATEWAY-IP 
+`ping` YOUR-DEFAULT-GATEWAY-IP 
 
 ![Successful default gateway ping test](ping.png)
 
@@ -62,7 +62,7 @@ This confirms that the computer can communicate with the gateway. It does not co
 
 ## Step 3: Test External Connectivity 
 
-In the command prompt, type 'ping' 8.8.8.8. 
+In the Command Prompt, type:  `ping` 8.8.8.8. 
 
 ![External connectivity ping test](8ping.png)
 

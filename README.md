@@ -56,7 +56,7 @@ In the Command Prompt, type:
 
 ![Successful default gateway ping test](ping.png)
 
-**Result:** 4 packets received, 0% packet loss. The IP responded successfully. 
+**Result:** **4 packets received, 0% packet loss. The IP responded successfully.** 
 
 This confirms that the computer can communicate with the gateway. It does not confirm that the internet or the clinic application is working. 
 
@@ -68,11 +68,7 @@ In the command prompt, type 'ping' 8.8.8.8.
 
 8.8.8.8 is a public DNS server operated by Google. We're using it's IP address to test connectivity without relying on DNS name resolution
 
-### Result
-
-- **Packets received:** 4/4
-- **Packet loss:** 0%
-- **Average response time:** 25 ms
+**Result: 4 packets received, 0% packet loss. The IP responded successfully.** 
 
 
 

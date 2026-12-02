@@ -6,15 +6,13 @@ I'm building this project to share what I'm learning as I develop my IT support 
 
 Let's learn together!
 
-## What Are We Learning Today?
+## The Scenario: A Medical Clinic 
 
 Imagine you're working in IT support at a medical clinic. An employee contacts you because they can't access an application they need for work.
 
-Where would you start?
-
 Instead of guessing, let's investigate the problem and gather evidence. I'll walk you through basic Windows troubleshooting and explain each step along the way.
 
-## Step 1: Let's Use `ipconfig`
+## Step 1: Let's Use `ipconfig'
 
 Before troubleshooting a network problem, let's find out how the computer is configured.
 
@@ -27,8 +25,9 @@ On your Windows computer:
 The `ipconfig` command displays information about your computer's network configuration. Think of it as asking your computer, "What network settings are you currently using?"
 
 
-
 Let's break down what you'll see.
+
+![Windows ipconfig output with personal network details concealed](ipconfig2.png)
 
 ### IPv4 Address: Your Computer's Network Address
 

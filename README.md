@@ -60,4 +60,12 @@ In the Command Prompt, type:
 
 This confirms that the computer can communicate with the gateway. It does not confirm that the internet or the clinic application is working. 
 
+## Step 3: Test External Connectivity 
+
+In the command prompt, type 'ping' 8.8.8.8. 
+
+**8.8.8.8 is a public DNS server operated by Google. We're using it's IP address to test connectivity without relying on DNS name resolution** 
+
+
+
 

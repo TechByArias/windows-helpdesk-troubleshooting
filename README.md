@@ -29,26 +29,21 @@ Let's break down what you'll see.
 
 ![Windows ipconfig output with personal network details concealed](ipconfig2.png)
 
-### IPv4 Address: Your Computer's Network Address
+### Connection-Specific DNS Suffix
+DNS stands for Domain Name System. Think of DNS as a contact list that helps computers find services by translating names into IP addresses. 
 
+### IPv4 Address
 Your IPv4 address identifies your computer on an IP network.
-
 Think of it like an address that helps network traffic reach the right device. For example, you might see `192.168.1.25`.
-
 This is a fictional example. Your actual address may look different.
 
-### Subnet Mask: Understanding Your Local Network
-
+### Subnet Mask
 The subnet mask helps your computer determine whether another IP address belongs to its local network or whether traffic needs to be sent elsewhere.
-
 You might see `255.255.255.0` in a typical home network example.
-
 The main idea is that the subnet mask helps define the boundaries of the local IP network.
 
-### Default Gateway: Your Route to Other Networks
-
+### Default Gateway
 Your default gateway is usually your router or another network device that forwards traffic toward other networks.
-
 Think of it like an exit from your neighborhood. When your computer needs to reach a destination outside its local network, it generally sends traffic through the default gateway.
 
 ## Step 2: Why Does This Matter in Healthcare IT?

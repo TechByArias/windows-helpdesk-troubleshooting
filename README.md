@@ -58,25 +58,4 @@ First, gather evidence. The `ipconfig` command helps you inspect the computer's 
 
 Remember: one command rarely tells you the whole story. Good IT support means investigating carefully, documenting what you discover, and choosing the next step based on evidence.
 
-## Step 3: Let's Practice Explaining It
 
-Imagine you're explaining these concepts to a teammate who has never worked in IT.
-
-1. What information does `ipconfig` display?
-2. What is an IPv4 address used for?
-3. What does a default gateway do?
-4. Why should we investigate before assuming the network is down?
-
-Try answering in your own words before looking up the answers. Teaching a concept is a great way to check whether you understand it.
-
-## What I've Learned
-
-As I continue this lab, I'll document my observations, explain what the results mean, and share the next troubleshooting steps.
-
-My goal is to make technical concepts easier to understand, one lab at a time.
-
-## Healthcare IT Connection
-
-Reliable computer access matters in healthcare because staff may need approved systems for scheduling, patient registration, and clinical workflows.
-
-This lab uses a fictional scenario and example IP addresses. No patient information or real workplace credentials are included.

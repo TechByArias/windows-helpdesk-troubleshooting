@@ -70,6 +70,15 @@ In the Command Prompt, type:  `ping` 8.8.8.8.
 
 **Result: 4 packets received, 0% packet loss. The IP responded successfully.** 
 
+## Step 4: Test DNS Resolution 
+
+In the Command Prompt, type: `nslookup google.com` 
+
+
+
+This checks whether DNS can translate a website name into an IP address. 
+
+
 
 
 

@@ -84,7 +84,13 @@ This checks whether DNS can translate a website name into an IP address.
 
 In the Command Prompt, type: `ping google.com`
 
+![Google connectivity ping test](pinggoogle.png)
+
 This test whether your computer can reach Google's hostname and resolve it to an IP address. 
+
+**Result: 4 packets received, 0% packet loss.** 
+
+This means Google's hostname resolved to an IP address, and all four ping requests received replies. This confirms DNS resolution and successful connectivity to that destination. 
 
 
 

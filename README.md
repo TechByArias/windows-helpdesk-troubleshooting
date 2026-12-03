@@ -74,7 +74,7 @@ In the Command Prompt, type:  `ping` 8.8.8.8.
 
 In the Command Prompt, type: `nslookup google.com` 
 
-
+![DNS resolution test](nslookup.png)
 
 This checks whether DNS can translate a website name into an IP address. 
 

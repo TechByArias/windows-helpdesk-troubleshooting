@@ -80,6 +80,12 @@ This checks whether DNS can translate a website name into an IP address.
 
 **Result: The lookup returned IP addresses for `google.com`, so DNS resolution worked for this test.** 
 
+## Step 5: Test Website Connectivity 
+
+In the Command Prompt, type: `ping google.com`
+
+This test whether your computer can reach Google's hostname and resolve it to an IP address. 
+
 
 
 

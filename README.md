@@ -78,6 +78,8 @@ In the Command Prompt, type: `nslookup google.com`
 
 This checks whether DNS can translate a website name into an IP address. 
 
+**Result: The lookup returned IP addresses for `google.com`, so DNS resolution worked for this test.** 
+
 
 
 

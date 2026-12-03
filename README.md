@@ -86,7 +86,7 @@ In the Command Prompt, type: `ping google.com`
 
 ![Google connectivity ping test](pinggoogle.png)
 
-This test whether your computer can reach Google's hostname and resolve it to an IP address. 
+This tests whether your computer can reach Google's hostname and resolve it to an IP address. 
 
 **Result: 4 packets received, 0% packet loss.** 
 
